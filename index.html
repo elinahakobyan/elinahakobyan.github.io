@@ -12,7 +12,7 @@
 .gallery-group{margin:24px 0 32px;scroll-margin-top:20px}.gallery-group>h3{font-size:21px;margin:0 0 14px}.gallery .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.gallery .project{background:var(--surface);border:1px solid var(--line);border-radius:15px;display:flex;flex-direction:column;overflow:hidden}.gallery .project-media{aspect-ratio:16/9;overflow:hidden;background:var(--hero);border-bottom:1px solid var(--line)}.gallery .project-media img,.gallery .project-media video,.gallery .project-media .visual{width:100%;height:100%;max-height:none;aspect-ratio:auto;object-fit:contain}.gallery .projectbody{padding:17px;flex:1}.project-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.gallery .projectbody h4{font-size:18px;margin:0;line-height:1.3}.project-open{background:none;border:0;color:var(--muted);font-size:21px;padding:0 3px;line-height:1.4}.project-open:hover{color:var(--accent)}.gallery .projectbody p{font-size:14px;line-height:1.55;margin:10px 0 12px}.gallery .projectbody .tags{margin:0;gap:5px}.gallery .tag{background:transparent;color:var(--ink);border-color:var(--line);border-radius:7px;font-size:12px;padding:3px 7px}.gallery details{padding-top:9px;margin-top:12px}.gallery details summary{font-size:12px;color:var(--muted)}.gallery .project:hover{transform:none;border-color:var(--muted)}
 [data-theme="light"] .tile,[data-theme="light"] .jobbox{background:var(--surface)}[data-theme="light"] .tint{background:#f2f1f6}[data-theme="light"] .tag,[data-theme="light"] .tint .tag{background:#f1f1f4;color:var(--ink);border-color:var(--line)}[data-theme="light"] .gallery .tag{background:transparent}[data-theme="light"] .avatar{background:#eae7f2;border-color:var(--line);color:var(--accent)}[data-theme="light"] .btn:not(.outline){background:#18181b;border-color:#18181b;color:#fff}[data-theme="light"] .flow span{background:#e9e9ed;color:var(--ink)}[data-theme="light"] .gallery .visual{background:radial-gradient(ellipse at center,#e6e1f0,#f2f2f5 80%);color:var(--accent)}[data-theme="light"] .contact{background:var(--surface)}
 @media(max-width:720px){header{position:relative;padding-right:60px}.theme-toggle{position:absolute;right:18px;top:18px}.gallery .projects{grid-template-columns:1fr;gap:16px}.gallery .projectbody{padding:18px}.gallery .projectbody h4{font-size:19px}.gallery .projectbody p{font-size:15px}}
-.cv-experience{margin:0;padding-left:20px;line-height:1.7}.cv-experience li{margin:0 0 12px;padding-left:3px}.cv-experience li:last-child{margin-bottom:0}.gallery .project-media video{background:#101012;object-fit:contain;display:block}.gallery .projectbody .tags:empty{display:none}.gallery .project-media{max-height:300px}.gallery .project-media video{width:100%;height:100%;object-fit:contain}@media(max-width:720px){.gallery .project-media{max-height:260px}}video::-webkit-media-controls-fullscreen-button{display:none}.gallery .external-project-preview{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;height:100%;width:100%;padding:18px;background:var(--hero);color:var(--accent);text-align:center;font-size:13px}.external-game-name{font-size:21px;font-weight:650;color:var(--ink);line-height:1.25}.external-project-preview:hover{background:var(--surface);text-decoration:none}.external-project-preview:hover span:last-child{text-decoration:underline}.gallery .external-project-preview:has(img){padding:0;background:#101012;display:block}.gallery .external-project-preview img{display:block;object-fit:contain}.gallery .project-link{display:inline-block;font-size:13px;color:var(--accent);margin-bottom:8px}.video-variants{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.video-variants button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:7px;padding:5px 10px;font-size:12px}.video-variants button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#111}.project-company{margin-bottom:7px;font-size:12px;color:var(--muted)}</style></head><body><header><a class="logo" href="#">ELINA HAKOBYAN<span class="accent">.</span></a><nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#ai">AI Development</a><a href="#contact">Contact</a></nav><button aria-label="Switch to light theme" class="theme-toggle" id="theme-toggle" title="Switch theme" type="button"><span aria-hidden="true">☀</span></button></header><main><div class="hero"><div class="eyebrow">HTML5 Game Developer · Yerevan, Armenia</div><h1>Hi, I'm Elina</h1><p>HTML5 Game Developer with 5+ years of commercial experience developing browser games, including casino games such as slots and betting games, as well as playable ads. Experienced in JavaScript, TypeScript, Phaser, and PixiJS. I use AI-powered development workflows to support prototyping, implementation, and problem-solving.</p><div class="buttons"><a class="btn" href="#projects">Explore my work ↗</a><a class="btn outline" href="#contact">Get in touch</a><a class="btn outline" download="Elina_Hakobyan_CV.pdf" id="cv">Download CV ↓</a></div><div aria-label="Portrait placeholder" class="avatar">EH</div></div><section class="about"><h2>About</h2><p>I develop browser games, from complete game clients and gameplay systems to responsive interfaces, backend integration, animation and performance optimization. I use AI-assisted development workflows to support engineering tasks and rapid prototyping.</p></section><section id="experience"><h2>Professional Experience<span class="accent">.</span></h2><div class="timeline" id="jobs"></div></section><section class="gallery" id="projects"><h2>Projects<span class="accent">.</span></h2><div class="gallery-group" id="games"><h3>Games</h3><div class="projects" id="games-grid"></div></div><div class="gallery-group" id="playable-ads"><h3>Playable Ads</h3><div class="projects" id="ads-grid"></div></div><p class="note">Gameplay recordings and external links are available for featured projects.</p></section><section id="skills"><h2>Technical Skills</h2><div class="bento" id="skills-grid"></div></section><section id="ai"><h2>AI-Assisted Development</h2><p>I use AI tools such as ChatGPT, Codex, Claude, and Claude Code throughout the development process, from design generation and technical planning to coding, debugging, and code review. I also use AI agents and multi-agent workflows to break down complex tasks and support rapid prototyping.</p></section><section><h2>Professional skills &amp; background</h2><div class="bento"><div class="tile wide"><h3>Soft Skills</h3><div class="tags" id="soft"></div></div><div class="tile"><h3>Languages</h3><p>Armenian — Native<br/>Russian — Highly proficient<br/>English — B2</p></div><div class="tile wide"><div class="eyebrow">2020 – 2024</div><h3>Yerevan State University</h3><p>Computer Science<br/>Faculty of Informatics and Applied Mathematics</p></div></div></section><div class="contact" id="contact"><h2>Get in touch</h2><p>Open to game development opportunities and collaborations.</p><div class="buttons"><a class="btn" href="mailto:elinnhakobyan@gmail.com">Email me ↗</a><a class="btn outline" href="https://www.linkedin.com/in/elina-hakobyan-a43635212/" rel="noopener" target="_blank">LinkedIn ↗</a><a class="btn outline" href="tel:+37444242202">+374 44 242202</a></div></div></main><footer><span>© 2026 Elina Hakobyan</span><span>Developer Portfolio</span></footer><script>
+.cv-experience{margin:0;padding-left:20px;line-height:1.7}.cv-experience li{margin:0 0 12px;padding-left:3px}.cv-experience li:last-child{margin-bottom:0}.gallery .project-media video{background:#101012;object-fit:contain;display:block}.gallery .projectbody .tags:empty{display:none}.gallery .project-media{max-height:300px}.gallery .project-media video{width:100%;height:100%;object-fit:contain}@media(max-width:720px){.gallery .project-media{max-height:260px}}video::-webkit-media-controls-fullscreen-button{display:none}.gallery .external-project-preview{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;height:100%;width:100%;padding:18px;background:var(--hero);color:var(--accent);text-align:center;font-size:13px}.external-game-name{font-size:21px;font-weight:650;color:var(--ink);line-height:1.25}.external-project-preview:hover{background:var(--surface);text-decoration:none}.external-project-preview:hover span:last-child{text-decoration:underline}.gallery .external-project-preview:has(img){padding:0;background:#101012;display:block}.gallery .external-project-preview img{display:block;object-fit:contain}.gallery .project-link{display:inline-block;font-size:13px;color:var(--accent);margin-bottom:8px}.video-variants{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.video-variants button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:7px;padding:5px 10px;font-size:12px}.video-variants button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#111}.project-company{margin-bottom:7px;font-size:12px;color:var(--muted)}.gallery .video-stage{position:relative;width:100%;height:100%;background:#101012}.gallery .video-preview{position:relative;width:100%;height:100%;display:block;padding:0;border:0;background:#101012;cursor:pointer}.gallery .video-preview img{display:block;width:100%;height:100%;object-fit:contain}.video-preview .play-icon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#252528d9;color:white;font-size:29px;line-height:1}.gallery .video-preview:hover .play-icon,.gallery .video-preview:focus-visible .play-icon{background:var(--accent);color:#111}.gallery .project-media [hidden]{display:none!important}</style></head><body><header><a class="logo" href="#">ELINA HAKOBYAN<span class="accent">.</span></a><nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#ai">AI Development</a><a href="#contact">Contact</a></nav><button aria-label="Switch to light theme" class="theme-toggle" id="theme-toggle" title="Switch theme" type="button"><span aria-hidden="true">☀</span></button></header><main><div class="hero"><div class="eyebrow">HTML5 Game Developer · Yerevan, Armenia</div><h1>Hi, I'm Elina</h1><p>HTML5 Game Developer with 5+ years of commercial experience developing browser games, including casino games such as slots and betting games, as well as playable ads. Experienced in JavaScript, TypeScript, Phaser, and PixiJS. I use AI-powered development workflows to support prototyping, implementation, and problem-solving.</p><div class="buttons"><a class="btn" href="#projects">Explore my work ↗</a><a class="btn outline" href="#contact">Get in touch</a><a class="btn outline" download="Elina_Hakobyan_CV.pdf" id="cv">Download CV ↓</a></div><div aria-label="Portrait placeholder" class="avatar">EH</div></div><section class="about"><h2>About</h2><p>I develop browser games, from complete game clients and gameplay systems to responsive interfaces, backend integration, animation and performance optimization. I use AI-assisted development workflows to support engineering tasks and rapid prototyping.</p></section><section id="experience"><h2>Professional Experience<span class="accent">.</span></h2><div class="timeline" id="jobs"></div></section><section class="gallery" id="projects"><h2>Projects<span class="accent">.</span></h2><div class="gallery-group" id="games"><h3>Games</h3><div class="projects" id="games-grid"></div></div><div class="gallery-group" id="playable-ads"><h3>Playable Ads</h3><div class="projects" id="ads-grid"></div></div><p class="note">Gameplay recordings and external links are available for featured projects.</p></section><section id="skills"><h2>Technical Skills</h2><div class="bento" id="skills-grid"></div></section><section id="ai"><h2>AI-Assisted Development</h2><p>I use AI tools such as ChatGPT, Codex, Claude, and Claude Code throughout the development process, from design generation and technical planning to coding, debugging, and code review. I also use AI agents and multi-agent workflows to break down complex tasks and support rapid prototyping.</p></section><section><h2>Professional skills &amp; background</h2><div class="bento"><div class="tile wide"><h3>Soft Skills</h3><div class="tags" id="soft"></div></div><div class="tile wide"><h3>Languages</h3><p>Armenian — Native<br/>Russian — Highly proficient<br/>English — B2</p></div><div class="tile wide"><div class="eyebrow">2020 – 2024</div><h3>Yerevan State University</h3><p>Computer Science<br/>Faculty of Informatics and Applied Mathematics</p></div></div></section><div class="contact" id="contact"><h2>Get in touch</h2><p>Open to game development opportunities and collaborations.</p><div class="buttons"><a class="btn" href="mailto:elinnhakobyan@gmail.com">Email me ↗</a><a class="btn outline" href="https://www.linkedin.com/in/elina-hakobyan-a43635212/" rel="noopener" target="_blank">LinkedIn ↗</a><a class="btn outline" href="tel:+37444242202">+374 44 242202</a></div></div></main><footer><span>© 2026 Elina Hakobyan</span><span>Developer Portfolio</span></footer><script>
 const portfolio={
   "core": [
     "JavaScript",
@@ -107,7 +107,8 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Portrait",
-          "src": "videos/game-1-P.mp4"
+          "src": "videos/game-1-P.mp4",
+          "poster": "images/room-decoration-01-poster.webp"
         }
       ]
     },
@@ -124,7 +125,8 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Portrait",
-          "src": "videos/game-2-P.mp4"
+          "src": "videos/game-2-P.mp4",
+          "poster": "images/room-decoration-02-poster.webp"
         }
       ]
     },
@@ -141,7 +143,8 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/game-3-L.mp4"
+          "src": "videos/game-3-L.mp4",
+          "poster": "images/hi-low-poster.webp"
         }
       ]
     },
@@ -155,7 +158,8 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/game-4-L.mp4"
+          "src": "videos/game-4-L.mp4",
+          "poster": "images/game-4-L-poster.webp"
         }
       ],
       "gameplayVideo": "videos/game-4-L.mp4",
@@ -171,11 +175,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/game-5-L.mp4"
+          "src": "videos/game-5-L.mp4",
+          "poster": "images/game-5-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/game-5-P.mp4"
+          "src": "videos/game-5-P.mp4",
+          "poster": "images/game-5-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/game-5-L.mp4",
@@ -194,11 +200,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-1-L.mp4"
+          "src": "videos/add-1-L.mp4",
+          "poster": "images/candy-landscape-01-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-1-P.mp4"
+          "src": "videos/add-1-P.mp4",
+          "poster": "images/add-1-P-poster.webp"
         }
       ]
     },
@@ -215,11 +223,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Portrait",
-          "src": "videos/add-2-P.mp4"
+          "src": "videos/add-2-P.mp4",
+          "poster": "images/candy-match3-poster.webp"
         },
         {
           "label": "Landscape",
-          "src": "videos/add-2-L.mp4"
+          "src": "videos/add-2-L.mp4",
+          "poster": "images/add-2-L-poster.webp"
         }
       ]
     },
@@ -236,11 +246,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-3-L.mp4"
+          "src": "videos/add-3-L.mp4",
+          "poster": "images/candy-landscape-02-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-3-P.mp4"
+          "src": "videos/add-3-P.mp4",
+          "poster": "images/add-3-P-poster.webp"
         }
       ]
     },
@@ -254,11 +266,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-4-L.mp4"
+          "src": "videos/add-4-L.mp4",
+          "poster": "images/add-4-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-4-P.mp4"
+          "src": "videos/add-4-P.mp4",
+          "poster": "images/add-4-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-4-L.mp4",
@@ -274,11 +288,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-5-L.mp4"
+          "src": "videos/add-5-L.mp4",
+          "poster": "images/add-5-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-5-P.mp4"
+          "src": "videos/add-5-P.mp4",
+          "poster": "images/add-5-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-5-L.mp4",
@@ -295,11 +311,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-6-L.mp4"
+          "src": "videos/add-6-L.mp4",
+          "poster": "images/add-6-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-6-P.mp4"
+          "src": "videos/add-6-P.mp4",
+          "poster": "images/add-6-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-6-L.mp4",
@@ -315,7 +333,8 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-7-L.mp4"
+          "src": "videos/add-7-L.mp4",
+          "poster": "images/add-7-L-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-7-L.mp4",
@@ -331,11 +350,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-8-L.mp4"
+          "src": "videos/add-8-L.mp4",
+          "poster": "images/add-8-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-8-P.mp4"
+          "src": "videos/add-8-P.mp4",
+          "poster": "images/add-8-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-8-L.mp4",
@@ -351,11 +372,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-9-L.mp4"
+          "src": "videos/add-9-L.mp4",
+          "poster": "images/add-9-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-9-P.mp4"
+          "src": "videos/add-9-P.mp4",
+          "poster": "images/add-9-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-9-L.mp4",
@@ -371,7 +394,8 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-10-L.mp4"
+          "src": "videos/add-10-L.mp4",
+          "poster": "images/add-10-L-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-10-L.mp4",
@@ -387,11 +411,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-11-L.mp4"
+          "src": "videos/add-11-L.mp4",
+          "poster": "images/add-11-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-11-P.mp4"
+          "src": "videos/add-11-P.mp4",
+          "poster": "images/add-11-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-11-L.mp4",
@@ -407,7 +433,8 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-12-L.mp4"
+          "src": "videos/add-12-L.mp4",
+          "poster": "images/add-12-L-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-12-L.mp4",
@@ -423,11 +450,13 @@ const portfolio={
       "videoVariants": [
         {
           "label": "Landscape",
-          "src": "videos/add-13-L.mp4"
+          "src": "videos/add-13-L.mp4",
+          "poster": "images/add-13-L-poster.webp"
         },
         {
           "label": "Portrait",
-          "src": "videos/add-13-P.mp4"
+          "src": "videos/add-13-P.mp4",
+          "poster": "images/add-13-P-poster.webp"
         }
       ],
       "gameplayVideo": "videos/add-13-L.mp4",
@@ -505,15 +534,34 @@ put('soft',tags(portfolio.soft));put('skills-grid',portfolio.skills.map(e=>`<art
 const visibleProjects=portfolio.projects.filter(p=>p.isPublished!==false);
 const companyName=id=>portfolio.jobs.find(j=>j.id===id)?.company||'Personal projects';
 function projectCard(p){
- const media=p.projectUrl?`<a class="external-project-preview" href="${esc(p.projectUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${esc(p.title)}">${p.thumbnail?`<img loading="lazy" src="${esc(p.thumbnail)}" alt="${esc(p.title)} artwork">`:`<span class="external-game-name">${esc(p.title)}</span><span>${esc(p.linkLabel)} ↗</span>`}</a>`:p.gameplayVideo?`<video controls playsinline controlslist="nofullscreen" disablepictureinpicture preload="metadata" aria-label="${esc(p.title)} video" ${p.thumbnail?`poster="${esc(p.thumbnail)}"`:''} src="${esc(p.gameplayVideo)}"></video>`:p.thumbnail?`<img loading="lazy" src="${esc(p.thumbnail)}" alt="${esc(p.title)}">`:`<div class="visual"><span aria-hidden="true">${esc(p.symbol||'▷')}</span><small>${p.overview?'CATEGORY OVERVIEW':'MEDIA PENDING'}</small></div>`;
- return `<article class="project" id="project-${esc(p.id)}"><div class="project-media">${media}</div><div class="projectbody">${p.companyId?`<div class="project-company">${esc(companyName(p.companyId))}</div>`:""}<div class="project-title"><h4>${esc(p.title)}</h4>${p.details?`<button type="button" class="project-open" data-project="${esc(p.id)}" aria-label="View ${esc(p.title)} details">↗</button>`:''}</div><p>${esc(p.description)}</p>${p.videoVariants?.length>1?`<div class="video-variants" role="group" aria-label="${esc(p.title)} orientation">${p.videoVariants.map((v,i)=>`<button type="button" data-video-src="${esc(v.src)}" ${i===0&&p.thumbnail?`data-poster="${esc(p.thumbnail)}"`:""} aria-pressed="${i===0}">${esc(v.label)}</button>`).join("")}</div>`:""}${p.projectUrl&&p.thumbnail?`<a class="project-link" href="${esc(p.projectUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.linkLabel)} ↗</a>`: ''}<div class="tags">${tags(p.technologies||[])}</div>${p.details?`<details id="details-${esc(p.id)}"><summary>Technical details</summary><p>${esc(p.details)}</p></details>`:''}</div></article>`;
+ const first=p.videoVariants?.[0];
+ const media=p.projectUrl?`<a class="external-project-preview" href="${esc(p.projectUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${esc(p.title)}">${p.thumbnail?`<img loading="lazy" src="${esc(p.thumbnail)}" alt="${esc(p.title)} artwork">`:`<span class="external-game-name">${esc(p.title)}</span><span>${esc(p.linkLabel)} ↗</span>`}</a>`:first?`<div class="video-stage"><button type="button" class="video-preview" data-video-src="${esc(first.src)}" aria-label="Play ${esc(p.title)} video"><img loading="lazy" src="${esc(first.poster)}" alt=""><span class="play-icon" aria-hidden="true">▶</span></button><video controls playsinline controlslist="nofullscreen" disablepictureinpicture preload="none" aria-label="${esc(p.title)} video" hidden></video></div>`:p.thumbnail?`<img loading="lazy" src="${esc(p.thumbnail)}" alt="${esc(p.title)}">`:`<div class="visual">${esc(p.title)}</div>`;
+ return `<article class="project" id="project-${esc(p.id)}"><div class="project-media">${media}</div><div class="projectbody">${p.companyId?`<div class="project-company">${esc(companyName(p.companyId))}</div>`:""}<div class="project-title"><h4>${esc(p.title)}</h4>${p.details?`<button type="button" class="project-open" data-project="${esc(p.id)}" aria-label="View ${esc(p.title)} details">↗</button>`:''}</div><p>${esc(p.description)}</p>${p.videoVariants?.length>1?`<div class="video-variants" role="group" aria-label="${esc(p.title)} orientation">${p.videoVariants.map((v,i)=>`<button type="button" data-video-src="${esc(v.src)}" data-poster="${esc(v.poster)}" aria-pressed="${i===0}">${esc(v.label)}</button>`).join("")}</div>`:""}${p.projectUrl&&p.thumbnail?`<a class="project-link" href="${esc(p.projectUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.linkLabel)} ↗</a>`: ''}<div class="tags">${tags(p.technologies||[])}</div>${p.details?`<details id="details-${esc(p.id)}"><summary>Technical details</summary><p>${esc(p.details)}</p></details>`:''}</div></article>`;
 }
 put('games-grid',visibleProjects.filter(p=>p.category!=='Playable Ads').map(projectCard).join(''));
 put('ads-grid',visibleProjects.filter(p=>p.category==='Playable Ads').map(projectCard).join(''));
 document.querySelectorAll('.project-open').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById('details-'+b.dataset.project);d.open=!d.open;if(d.open)d.scrollIntoView({block:'nearest'});}));
 const gameplayVideos=[...document.querySelectorAll('.project-media video')];
 gameplayVideos.forEach(video=>video.addEventListener('play',()=>gameplayVideos.forEach(other=>{if(other!==video)other.pause();})));
-document.querySelectorAll('.video-variants button').forEach(button=>button.addEventListener('click',()=>{const group=button.closest('.video-variants');const video=button.closest('.project').querySelector('video');if(video.getAttribute('src')===button.dataset.videoSrc)return;video.pause();video.src=button.dataset.videoSrc;if(button.dataset.poster)video.poster=button.dataset.poster;else video.removeAttribute('poster');video.load();group.querySelectorAll('button').forEach(choice=>choice.setAttribute('aria-pressed',String(choice===button)));}));
+document.querySelectorAll('.video-preview').forEach(preview=>preview.addEventListener('click',()=>{
+ const video=preview.nextElementSibling;
+ video.src=preview.dataset.videoSrc;
+ video.hidden=false;
+ preview.hidden=true;
+ video.play().catch(()=>{});
+}));
+document.querySelectorAll('.video-variants button').forEach(button=>button.addEventListener('click',()=>{
+ const card=button.closest('.project');
+ const group=button.closest('.video-variants');
+ if(button.getAttribute('aria-pressed')==='true')return;
+ const preview=card.querySelector('.video-preview');
+ const video=card.querySelector('video');
+ video.pause();video.removeAttribute('src');video.load();video.hidden=true;
+ preview.dataset.videoSrc=button.dataset.videoSrc;
+ preview.querySelector('img').src=button.dataset.poster;
+ preview.hidden=false;
+ group.querySelectorAll('button').forEach(choice=>choice.setAttribute('aria-pressed',String(choice===button)));
+}));
 const themeButton=document.getElementById('theme-toggle');
 function setTheme(theme){document.documentElement.dataset.theme=theme;const next=theme==='dark'?'light':'dark';themeButton.querySelector('span').textContent=theme==='dark'?'☀':'☾';themeButton.setAttribute('aria-label','Switch to '+next+' theme');themeButton.title='Switch to '+next+' theme';try{localStorage.setItem('portfolio-theme',theme)}catch(e){}}
 let savedTheme;try{savedTheme=localStorage.getItem('portfolio-theme')}catch(e){}setTheme(savedTheme==='light'?'light':'dark');
